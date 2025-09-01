@@ -115,12 +115,14 @@ def run_bot():
 
             if gagal_total >= 4:
                 print("\033[91mTotal gagal sudah 4x, program dihentikan otomatis!\033[0m")
-                break
+                return
 
             jeda = random.uniform(jeda_min, jeda_max)
             # print(f"Menunggu {jeda:.2f} detik sebelum mengirim pesan berikutnya...")
             time.sleep(jeda)
-            
+        if no_response_count >= max_no_respon:
+        # Jika keluar dari for-loop karena break, hentikan while True juga
+            return
         save_last_index(0)
         print("\033[94mKembali ke pesan awal...\033[0m")
         
