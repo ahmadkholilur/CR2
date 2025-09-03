@@ -113,7 +113,7 @@ def run_bot():
             
             save_last_index(idx + 1)  # Simpan index terakhir yang sudah dikirim
 
-            if gagal_total >= 4:
+            if gagal_total >= max_no_respon:
                 print("\033[91mTotal gagal sudah 4x, program dihentikan otomatis!\033[0m")
                 return
 
