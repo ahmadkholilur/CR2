@@ -151,7 +151,7 @@ def get_max_no_response():
 
 def main():
     while True:
-        print("\033[94m\n*** MENU BOT CHATROOM INDODAX ***\033[0m")
+        print("\033[95m\n*** MENU BOT CHATROOM INDODAX ***\033[0m")
         print("1. Isi Cookie (perbaharui jika kadaluarsa)")
         print("2. Isi User-Agent (jika sudah abaikan)")
         print("3. Run bot")
